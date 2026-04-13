@@ -1,0 +1,9 @@
+<h1>Your Cart 🧾</h1>
+
+{% for i in items %}
+  <p>{{ i.name }} x {{ i.qty }} = ₹{{ i.total }}</p>
+{% endfor %}
+
+<h3>Total: ₹{{ total }}</h3>
+
+<a href="/">Back</a>
